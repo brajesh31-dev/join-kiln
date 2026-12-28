@@ -63,3 +63,7 @@ The official [2025 GovTech Hackathon DATA Challenge](https://hackathon.govtech.s
 - [Rights notice](NOTICE.md)
 
 No account, identity data, uploads, exports, analytics, storage or external submission. Refresh ends the fictional session. There is no active registry or release workflow and no separate reuse license is granted.
+
+## Verified hosted source preview
+
+[Open Join Kiln](https://brajesh31-dev.github.io/join-kiln/). On 2026-12-28, exact source commit `7f1dc751c330da07c69ad1756d009c46312822d5` passed [Pages/browser verification](https://github.com/brajesh31-dev/join-kiln/actions/runs/52283980113) and [CodeQL](https://github.com/brajesh31-dev/join-kiln/actions/runs/52283980141). Ten expected public resources matched their source bytes; an unknown route returned the exact custom HTTP 404. In actual live browser interaction, the Glaze sample bench exact inner join yielded four pairs and three unmatched on each side. Trim + lowercase with full outer join yielded five pairs, two unmatched on each side, nine output rows. Excluding the second A1 tile reduced pairs to three and output to seven; Undo restored five pairs and nine output rows. All four GitHub security alert lists showed zero open findings, the repository had one main branch and no open PRs or issues. This is a point-in-time source-preview check, not a reuse licence, data-quality or real matching-decision assurance.
