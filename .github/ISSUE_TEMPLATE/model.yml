@@ -1,0 +1,10 @@
+name: Model or documentation correction
+description: Suggest a concrete correction to the join semantics.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern and independent expected result
+      description: Do not include real records or personal data.
+    validations:
+      required: true
