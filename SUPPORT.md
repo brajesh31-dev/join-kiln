@@ -1,0 +1,3 @@
+# Support
+
+Report a reproducible model issue using the fictional scenario, included row IDs, policy, join mode, output filter, expected tuples or counts and observed behavior. For layout problems include browser version, viewport and motion preference. Do not include real administrative records, personal identifiers, database credentials or private data. See [model](docs/MODEL.md) for missing-key and cardinality behavior and [testing](docs/TESTING.md) for troubleshooting. Follow [security guidance](SECURITY.md) for security concerns. This preview is not an actual integration or record-linkage service.
