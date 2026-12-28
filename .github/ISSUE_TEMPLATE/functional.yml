@@ -1,0 +1,16 @@
+name: Functional issue
+description: Report a reproducible fictional table join problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Scenario, included rows, policy and mode
+      description: Use the fictional catalogues only.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed row tuples or counts
+    validations:
+      required: true
